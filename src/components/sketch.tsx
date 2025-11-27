@@ -38,6 +38,61 @@ const Sketch: VoidComponent = () => (
 				controls.circleMovement = value;
 			}}
 		/>
+
+		<RangeInput
+			label="circle count"
+			min={1}
+			max={300}
+			step={1}
+			value={controls.circleCount}
+			onChange={(value) => {
+				controls.circleCount = value;
+			}}
+		/>
+
+		<RangeInput
+			label="square size"
+			min={1}
+			max={100}
+			step={0.1}
+			value={controls.squareSize}
+			onChange={(value) => {
+				controls.squareSize = value;
+			}}
+		/>
+
+		<RangeInput
+			label="square speed"
+			min={0.000_01}
+			max={0.1}
+			step={0.000_01}
+			value={controls.squareSpeed}
+			onChange={(value) => {
+				controls.squareSpeed = value;
+			}}
+		/>
+
+		<RangeInput
+			label="square movement"
+			min={1}
+			max={100}
+			step={1}
+			value={controls.squareMovement}
+			onChange={(value) => {
+				controls.squareMovement = value;
+			}}
+		/>
+
+		<RangeInput
+			label="square count"
+			min={1}
+			max={300}
+			step={1}
+			value={controls.squareCount}
+			onChange={(value) => {
+				controls.squareCount = value;
+			}}
+		/>
 	</Folder>
 );
 

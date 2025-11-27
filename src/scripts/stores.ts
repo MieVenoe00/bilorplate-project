@@ -33,6 +33,11 @@ const controls = createMutable({
 	circleRadius: 16,
 	circleSpeed: 0.071,
 	circleMovement: 100,
+	circleCount: 100,
+	squareSize: 24,
+	squareCount: 50,
+	squareSpeed: 0.05,
+	squareMovement: 150,
 });
 
 export { controls, internal };
